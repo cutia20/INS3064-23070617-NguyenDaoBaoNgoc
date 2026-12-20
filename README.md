@@ -2,7 +2,7 @@
 
 # 🌸 INS3064 — Multimedia Design & Web Development
 
-**Nguyen Dao Bao Ngoc (Jewel)** &bull; Student ID: `23070617`
+**Nguyen Dao Bao Ngoc ** &bull; Student ID: `23070617`
 
 ![Course](https://img.shields.io/badge/Course-INS3064-f472b6?style=for-the-badge)
 ![PHP](https://img.shields.io/badge/PHP-8.0+-a78bfa?style=for-the-badge&logo=php&logoColor=white)
