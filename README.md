@@ -70,6 +70,6 @@
 
 <div align="center">
 
-Made with 💖 by **Nguyen Dao Bao Ngoc** (`23070617`)
+Thank you for reading and watching hehe^^
 
 </div>
