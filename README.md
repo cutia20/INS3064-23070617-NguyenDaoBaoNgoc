@@ -7,7 +7,8 @@
 ![Course](https://img.shields.io/badge/Course-INS3064-f472b6?style=for-the-badge)
 ![PHP](https://img.shields.io/badge/PHP-8.0+-a78bfa?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-60a5fa?style=for-the-badge&logo=mysql&logoColor=white)
-![Status](https://img.shields.io/badge/Videos-Week%2001--07%20%E2%9C%85-34d399?style=for-the-badge)
+![Videos](https://img.shields.io/badge/Videos-Week%2001--07%20%E2%9C%85-34d399?style=for-the-badge)
+![Exercises](https://img.shields.io/badge/Exercises-Week%2001--13%20%E2%9C%85-fbbf24?style=for-the-badge)
 
 </div>
 
@@ -52,20 +53,19 @@
 
 | Week | Exercise Topic | Code Folder | Status |
 | :---: | :--- | :--- | :---: |
-| **09** | Exercise 09 — Error Handling and Debugging | [`week-09/exercise`](week-09/exercise) | ⏳ Pending |
-| **10** | Exercise 10 — PHP with MySQL | [`week-10/exercise`](week-10/exercise) | ⏳ Pending |
-| **11** | Exercise 11 — Programming Techniques (OOP & MVC) | [`week-11/exercise`](week-11/exercise) | ⏳ Pending |
-| **12** | Exercise 12 — Web Application Development | [`week-12/exercise`](week-12/exercise) | ⏳ Pending |
-| **13** | Exercise 13 — Cookies and Sessions | [`week-13/exercise`](week-13/exercise) | ⏳ Pending |
+| **09** | Exercise 09 — Error Handling and Debugging | [`week-09/exercise`](week-09/exercise) | ✅ Done |
+| **10** | Exercise 10 — PHP with MySQL (PDO CRUD & Pagination) | [`week-10/exercise`](week-10/exercise) | ✅ Done |
+| **11** | Exercise 11 — Programming Techniques (OOP & MVC) | [`week-11/exercise`](week-11/exercise) | ✅ Done |
+| **12** | Exercise 12 — Web Application Development (Mini Project) | [`week-12/exercise`](week-12/exercise) | ✅ Done |
+| **13** | Exercise 13 — Cookies, Sessions & RBAC | [`week-13/exercise`](week-13/exercise) | ✅ Done |
 
 ---
-
 ## 💻 How to Run Locally with XAMPP
 
 1. Start **Apache** and **MySQL** in the XAMPP Control Panel.
 2. Open `http://localhost/INS3064-23070617/week-NN/exercise/` or `http://localhost/INS3064-23070617/week-NN/homework/` in your browser.
 3. For standalone SQL assignments (Weeks 04–07), import the `.sql` files from top to bottom in phpMyAdmin (`http://localhost/phpmyadmin`).
-
+4. For the PHP & MySQL exercise apps (Weeks 10–13), each app auto-creates its database and seeds sample data on first load.
 ---
 
 <div align="center">
