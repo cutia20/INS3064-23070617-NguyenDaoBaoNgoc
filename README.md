@@ -1,34 +1,75 @@
-# INS3064 - Multimedia Design and Web Development
+<div align="center">
 
-## Student Information
-- **Full Name:** Nguyen Dao Bao Ngoc
-- **Student ID:** 23070617
-- **Course:** INS3064 - Multimedia Design and Web Development
-- **Semester:** Fall 2026
-- **YouTube Playlist:** [INS3064 — Homework — Nguyen Dao Bao Ngoc](https://www.youtube.com/playlist?list=PL_YOUR_PLAYLIST_ID)
+# 🌸 INS3064 — Multimedia Design & Web Development
 
----
+**Nguyen Dao Bao Ngoc (Jewel)** &bull; Student ID: `23070617`
 
-## 📌 Homework 04: University Database Design
-- **Deliverables:** `university_db.sql`, `homework04.zip`
-- **Video Demonstration (Unlisted):** [Watch Homework 04 Video](https://youtu.be/FlotQqVSphA)
-- **Description:** Complete relational database schema for `university_db` with 6 tables, primary/foreign keys, constraints, and seed data.
+![Course](https://img.shields.io/badge/Course-INS3064-f472b6?style=for-the-badge)
+![PHP](https://img.shields.io/badge/PHP-8.0+-a78bfa?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-Database-60a5fa?style=for-the-badge&logo=mysql&logoColor=white)
+![Status](https://img.shields.io/badge/Videos-Week%2001--07%20%E2%9C%85-34d399?style=for-the-badge)
+
+</div>
 
 ---
 
-## 📌 Homework 05: University SQL Queries
-- **Deliverables:** `university_queries.sql`, `homework05.zip`
-- **Video Demonstration (Unlisted):** [Watch Homework 05 Video](https://youtu.be/H9MkkqnvReE)
-- **Description:** 10 documented SQL queries executing live on `university_db` covering `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `LIKE`, `GROUP BY + HAVING`, and multi-table `JOINs`.
+## 🎀 About This Repository
+- **Student:** Nguyen Dao Bao Ngoc (`23070617`)
+- **GitHub Repo:** [INS3064-23070617-NguyenDaoBaoNgoc](https://github.com/cutia20/INS3064-23070617-NguyenDaoBaoNgoc)
+- **YouTube Playlist:** [INS3064 - 23070617 - Nguyen Dao Bao Ngoc](https://www.youtube.com/playlist?list=PLBAHUxTvk7N4)
+- **Tech Stack:** PHP 8.0+, MySQL / MariaDB, XAMPP, HTML5, CSS3, jQuery 3.7, AJAX
+- **Structure:** One folder per week (`week-01/` to `week-13/`) with separate `exercise/` and `homework/` directories.
 
 ---
 
-## 📌 Homework 06: Bookstore Database Design
-- **Deliverables:** `bookstore_erd.md`, `bookstore_db.sql`, `homework06.zip`
-- **Video Demonstration (Unlisted):** [Watch Homework 06 Video](https://youtu.be/7JXe9gaT_hA)
-- **Description:** Complete 3NF relational database design for an online bookstore featuring 10 tables, composite keys, check constraints, text-based ERD, and realistic sample data.
+## ✨ Submissions Overview
 
-### 📌 Homework 07: Bookstore Advanced SQL Queries
-* **Deliverables:** `bookstore_queries.sql`, `homework07.zip`
-* **Video Demonstration (Unlisted):** [Watch Homework 07 Video](https://youtu.be/VsBAY0teA7k)
-* **Description:** 10 documented advanced SQL queries executing live on `bookstore_db` covering multi-table `INNER/LEFT JOINs`, `GROUP BY`, `HAVING`, nested subqueries, `CREATE VIEW` (`v_book_sales_summary`), and combined monthly revenue reporting using `UNION ALL` and date functions.
+### 🌷 Midterm Portfolio (Weeks 01–07) — *Homework + Demo Videos*
+
+| Week | Assignment | Code | Demo Video |
+| :---: | :--- | :--- | :---: |
+| **01** | Exercise 01 — Introduction to PHP | [`week-01/exercise`](week-01/exercise) | — |
+| **01** | Homework 01 — Personal Portfolio | [`week-01/homework`](week-01/homework) | [▶️ Watch](https://youtu.be/Lwluk7KT3ic) |
+| **02** | Exercise 02 — Programming with PHP | [`week-02/exercise`](week-02/exercise) | — |
+| **02** | Homework 02 — Student Grade Calculator | [`week-02/homework`](week-02/homework) | [▶️ Watch](https://youtu.be/fxXR6wwO2hw) |
+| **03** | Exercise 03 — Dynamic Websites and Forms | [`week-03/exercise`](week-03/exercise) | — |
+| **03** | Homework 03 — Registration & Survey Form | [`week-03/homework`](week-03/homework) | [▶️ Watch](https://youtu.be/xaOiIJxnM4s) |
+| **04** | Exercise 04 — Introduction to MySQL | [`week-04/exercise`](week-04/exercise) | — |
+| **04** | Homework 04 — University Database | [`week-04/homework`](week-04/homework) | [▶️ Watch](https://youtu.be/FlotQqVSphA) |
+| **05** | Exercise 05 — Introduction to SQL | [`week-05/exercise`](week-05/exercise) | — |
+| **05** | Homework 05 — University SQL Queries | [`week-05/homework`](week-05/homework) | [▶️ Watch](https://youtu.be/H9MkkqnvReE) |
+| **06** | Exercise 06 — Database Design | [`week-06/exercise`](week-06/exercise) | — |
+| **06** | Homework 06 — Online Bookstore ERD & Schema | [`week-06/homework`](week-06/homework) | [▶️ Watch](https://youtu.be/7JXe9gaT_hA) |
+| **07** | Exercise 07 — Advanced SQL | [`week-07/exercise`](week-07/exercise) | — |
+| **07** | Homework 07 — Bookstore Advanced SQL Queries | [`week-07/homework`](week-07/homework) | [▶️ Watch](https://youtu.be/VsBAY0teA7k) |
+
+### 📝 Midterm Review (Week 08)
+| Week | Item | Location | Note |
+| :---: | :--- | :--- | :---: |
+| **08** | Review Notes & Optional Practice | `week-08/` | Exam Week |
+
+### 🌼 Practice Exercises (Weeks 09–13)
+
+| Week | Exercise Topic | Code Folder | Status |
+| :---: | :--- | :--- | :---: |
+| **09** | Exercise 09 — Error Handling and Debugging | [`week-09/exercise`](week-09/exercise) | ⏳ Pending |
+| **10** | Exercise 10 — PHP with MySQL | [`week-10/exercise`](week-10/exercise) | ⏳ Pending |
+| **11** | Exercise 11 — Programming Techniques (OOP & MVC) | [`week-11/exercise`](week-11/exercise) | ⏳ Pending |
+| **12** | Exercise 12 — Web Application Development | [`week-12/exercise`](week-12/exercise) | ⏳ Pending |
+| **13** | Exercise 13 — Cookies and Sessions | [`week-13/exercise`](week-13/exercise) | ⏳ Pending |
+
+---
+
+## 💻 How to Run Locally with XAMPP
+
+1. Start **Apache** and **MySQL** in the XAMPP Control Panel.
+2. Open `http://localhost/INS3064-23070617/week-NN/exercise/` or `http://localhost/INS3064-23070617/week-NN/homework/` in your browser.
+3. For standalone SQL assignments (Weeks 04–07), import the `.sql` files from top to bottom in phpMyAdmin (`http://localhost/phpmyadmin`).
+
+---
+
+<div align="center">
+
+Made with 💖 by **Nguyen Dao Bao Ngoc** (`23070617`)
+
+</div>
